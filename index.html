@@ -1,0 +1,201 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Delicious Bites | Ultimate Restaurant Experience</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Delicious Bites — Authentic Nigerian, American, Indian & Chinese cuisine. Family-friendly restaurant with bar, kids zone, free delivery. Rated 4.8/5.">
+    <meta name="keywords" content="restaurant, Nigerian food, American food, Indian food, Chinese food, family restaurant, catering, bar, kids zone, loyalty program">
+    <meta name="author" content="Delicious Bites">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Delicious Bites Restaurant – Global Flavors">
+    <meta property="og:description" content="Experience authentic global cuisine. Download our app, join loyalty program!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=1200">
+    <meta property="og:type" content="restaurant">
+    <link rel="stylesheet" href="style.css">
+    <link rel="canonical" href="https://deliciousbites.com/index.html">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+    
+    <!-- Preconnect for faster loading -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Bootstrap + Icons + Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    
+   
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+    <i class="bi bi-megaphone-fill me-2"></i>
+    NEW: Try our Summer Special Menu! | Free delivery on all orders this week 🚚 | Buy 2 Get 1 Free
+</div>
+
+<!-- Status Badge & Breadcrumb (hidden on mobile) -->
+<div class="container mt-2 d-none d-md-block">
+    <div class="d-flex justify-content-between align-items-center">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#hero">Home</a></li>
+                <li class="breadcrumb-item active">Full Experience</li>
+            </ol>
+        </nav>
+        <div class="status-badge"><i class="bi bi-circle-fill me-1" style="font-size: 0.6rem;"></i> Open Now • Closes at 11PM</div>
+    </div>
+</div>
+
+<!-- Language & Dark Mode Toggles -->
+<div class="lang-selector"><i class="bi bi-globe"></i> English ▼</div>
+<button class="dark-mode-toggle" onclick="document.body.classList.toggle('dark-mode')"><i class="bi bi-moon-stars"></i> Dark/Light</button>
+
+<!-- Floating Action Buttons -->
+<div class="fab-buttons">
+    <a href="#order" class="fab" title="Order Now"><i class="bi bi-bag-check-fill"></i></a>
+    <a href="tel:+15551234567" class="fab phone" title="Call Us"><i class="bi bi-telephone-fill"></i></a>
+    <a href="https://wa.me/15551234567" class="fab whatsapp" title="WhatsApp Chat"><i class="bi bi-whatsapp"></i></a>
+</div>
+
+<!-- Back to Top Button -->
+<a href="#hero" class="back-to-top" title="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#hero">Delicious Bites</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+                <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero" class="hero-section">
+    <div class="container">
+        <div class="hero-content animate-on-scroll">
+            <h1>Welcome to Delicious Bites</h1>
+            <p>Authentic Nigerian · American · Indian · Chinese Cuisine<br>Family Friendly | Craft Bar | Kids Zone | Free Delivery</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="#menu" class="btn btn-primary btn-lg">Explore Menu</a>
+                <a href="#order" class="btn btn-outline-light btn-lg">Order Now</a>
+                <a href="#app" class="btn btn-outline-light btn-lg">Download App</a>
+            </div>
+            <div class="mt-4">
+                <span class="badge bg-warning text-dark me-2">⭐ Rated 4.8/5</span>
+                <span class="badge bg-danger">🔥 10k+ Orders</span>
+                <span class="badge bg-success">🚚 Free Delivery $15+</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Badges -->
+<div class="container mt-4">
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+        <span class="badge bg-light text-dark p-3"><i class="bi bi-star-fill text-warning"></i> 4.8/5 (2k+ reviews)</span>
+        <span class="badge bg-light text-dark p-3"><i class="bi bi-shield-check text-success"></i> Halal Certified</span>
+        <span class="badge bg-light text-dark p-3"><i class="bi bi-award text-primary"></i> Michelin Guide 2024</span>
+        <span class="badge bg-light text-dark p-3"><i class="bi bi-truck text-info"></i> Free Delivery</span>
+    </div>
+</div>
+
+<!-- Statistics -->
+<section class="py-5"><div class="container"><div class="row g-4 text-center"><div class="col-md-3"><div class="stat-card"><div class="stat-number display-4 fw-bold text-primary">12+</div><p>Years Excellence</p></div></div><div class="col-md-3"><div class="stat-card"><div class="stat-number display-4 fw-bold text-primary">80+</div><p>Signature Dishes</p></div></div><div class="col-md-3"><div class="stat-card"><div class="stat-number display-4 fw-bold text-primary">5K+</div><p>Happy Customers</p></div></div><div class="col-md-3"><div class="stat-card"><div class="stat-number display-4 fw-bold text-primary">15+</div><p>Award Chefs</p></div></div></div></div></section>
+
+<!-- Mobile App Download -->
+<section id="app" class="py-5 bg-light"><div class="container text-center"><h2 class="fw-bold mb-3">📱 Download Our Mobile App</h2><p>Order faster, earn double points, and get exclusive app-only offers!</p><div class="d-flex justify-content-center flex-wrap"><a href="#" class="app-btn" style="cursor:default;"><i class="bi bi-apple"></i> App Store</a><a href="#" class="app-btn" style="cursor:default;"><i class="bi bi-google-play"></i> Google Play</a></div><div class="mt-3"><span class="badge bg-primary">⭐ 4.9 rating | 50k+ downloads</span></div></div></section>
+
+<!-- QR Code Menu -->
+<section class="py-3 text-center"><div class="container"><div class="qr-code"><i class="bi bi-qr-code-scan fs-1"></i><p>Scan for Digital Menu</p><small>View menu on your phone</small></div></div></section>
+
+<!-- Loyalty Dashboard -->
+<section id="loyalty" class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4">🏆 Loyalty Program Dashboard</h2><div class="loyalty-dashboard"><div class="row align-items-center"><div class="col-md-4 text-center"><i class="bi bi-trophy-fill fs-1"></i><h3>Silver Member</h3><p>200 points from Gold!</p></div><div class="col-md-4"><div class="points-card"><h4>Your Points</h4><p class="display-4 fw-bold">1,280</p><progress value="1280" max="2000" class="w-100" style="height:10px; border-radius:10px;"></progress><p class="mt-2">Next: Gold (2,000 pts)</p></div></div><div class="col-md-4"><div class="points-card"><h4>Perks</h4><ul class="list-unstyled"><li>✓ Free Dessert Birthday</li><li>✓ 10% off every 5th order</li><li>✓ Priority delivery</li></ul></div></div></div><div class="text-center mt-3"><a href="#order" class="btn btn-light">Redeem Points →</a></div></div></div></section>
+
+<!-- Chef Videos -->
+<section class="py-5 bg-light"><div class="container"><h2 class="text-center fw-bold mb-4">🎥 Chef's Cooking Tutorials</h2><div class="row g-4"><div class="col-md-4"><div class="video-card"><div class="video-thumb"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=300" alt="Cooking" loading="lazy"><div class="play-icon"><i class="bi bi-play-circle-fill"></i></div></div><div class="p-3"><h5 data-tooltip="Watch Chef Amina's secret recipe">Afang Soup Masterclass</h5><p>Chef Amina's secret recipe</p><span class="badge bg-danger">Watch Demo</span></div></div></div><div class="col-md-4"><div class="video-card"><div class="video-thumb"><img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=300" alt="Cooking" loading="lazy"><div class="play-icon"><i class="bi bi-play-circle-fill"></i></div></div><div class="p-3"><h5>Butter Chicken Magic</h5><p>Authentic Indian spices</p><span class="badge bg-danger">Watch Demo</span></div></div></div><div class="col-md-4"><div class="video-card"><div class="video-thumb"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=300" alt="Cooking" loading="lazy"><div class="play-icon"><i class="bi bi-play-circle-fill"></i></div></div><div class="p-3"><h5>Perfect Burger Recipe</h5><p>American classic</p><span class="badge bg-danger">Watch Demo</span></div></div></div></div></div></section>
+
+<!-- Weekly Specials Table -->
+<section class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4">📅 Weekly Specials</h2><table class="specials-table"><thead><tr><th>Day</th><th>Special</th><th>Discount</th><th>Time</th></tr></thead><tbody><tr><td>Monday</td><td>Burger Night</td><td>20% OFF</td><td>5PM-9PM</td></tr><tr><td>Tuesday</td><td>Taco Tuesday</td><td>Buy 1 Get 1</td><td>All Day</td></tr><tr><td>Wednesday</td><td>Wine & Dine</td><td>Half-price Wine</td><td>4PM-7PM</td></tr><tr><td>Thursday</td><td>Afang Soup Special</td><td>$7.99</td><td>All Day</td></tr><tr><td>Friday-Sunday</td><td>Live Music + BBQ</td><td>Free Appetizer</td><td>6PM-10PM</td></tr></tbody></table></div></section>
+
+<!-- Awards Wall -->
+<section class="py-5 bg-light"><div class="container"><h2 class="text-center fw-bold mb-4">🏅 Awards & Certifications</h2><div class="row g-4"><div class="col-md-3 award-item"><div class="award-icon"><i class="bi bi-trophy-fill"></i></div><h5>Best Restaurant 2024</h5><small>City Food Awards</small></div><div class="col-md-3 award-item"><div class="award-icon"><i class="bi bi-star-fill"></i></div><h5>Michelin Guide</h5><small>Recommended 2024</small></div><div class="col-md-3 award-item"><div class="award-icon"><i class="bi bi-shield-check"></i></div><h5>Halal Certified</h5><small>Official Certificate</small></div><div class="col-md-3 award-item"><div class="award-icon"><i class="bi bi-award"></i></div><h5>Excellence Award</h5><small>Hospitality 2023</small></div></div></div></section>
+
+<!-- Order Tracking Mock -->
+<section class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4">📦 Track Your Order</h2><div class="order-tracking"><div class="tracking-step"><div class="step-icon"><i class="bi bi-check-lg"></i></div><p>Order Placed</p></div><div class="tracking-step"><div class="step-icon"><i class="bi bi-egg-fried"></i></div><p>Preparing</p></div><div class="tracking-step"><div class="step-icon"><i class="bi bi-bicycle"></i></div><p>Out for Delivery</p></div><div class="tracking-step"><div class="step-icon"><i class="bi bi-house-check"></i></div><p>Delivered</p></div></div><div class="text-center mt-4"><span class="badge bg-primary">Order #DB-2025-0628 • Est. Delivery: 25-35 min</span></div></div></section>
+
+<!-- Team Gallery -->
+<section class="py-5 bg-light"><div class="container"><h2 class="text-center fw-bold mb-4">👥 Meet Our Team</h2><div class="row g-4"><div class="col-md-3"><div class="team-card text-center"><img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=100" class="rounded-circle mb-3" width="80" height="80" loading="lazy"><h5>Chef Amina</h5><p>Head Chef, 15yrs exp</p></div></div><div class="col-md-3"><div class="team-card text-center"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=100" class="rounded-circle mb-3" width="80" height="80" loading="lazy"><h5>Chef Kevin</h5><p>American Cuisine</p></div></div><div class="col-md-3"><div class="team-card text-center"><img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=100" class="rounded-circle mb-3" width="80" height="80" loading="lazy"><h5>Chef Mei</h5><p>Asian Specialist</p></div></div><div class="col-md-3"><div class="team-card text-center"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100" class="rounded-circle mb-3" width="80" height="80" loading="lazy"><h5>Sarah Johnson</h5><p>General Manager</p></div></div></div></div></section>
+
+<!-- Blog / News Section -->
+<section class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4">📰 Latest News</h2><div class="row g-4"><div class="col-md-4"><div class="blog-card"><i class="bi bi-newspaper fs-2"></i><h5 class="mt-2">New Summer Menu Launch</h5><p>Introducing 10 new seasonal dishes starting June 1st.</p><span class="badge bg-primary">Read More</span></div></div><div class="col-md-4"><div class="blog-card"><i class="bi bi-calendar-event fs-2"></i><h5 class="mt-2">Holiday Hours Announced</h5><p>Special hours for Independence Day celebration.</p><span class="badge bg-primary">Read More</span></div></div><div class="col-md-4"><div class="blog-card"><i class="bi bi-trophy fs-2"></i><h5 class="mt-2">Award Win 2024</h5><p>We won "Best Family Restaurant" award!</p><span class="badge bg-primary">Read More</span></div></div></div></div></section>
+
+<!-- Gift Cards Section -->
+<section class="py-5 bg-light"><div class="container text-center"><h2 class="fw-bold mb-4">🎟️ Gift Cards</h2><div class="d-flex justify-content-center flex-wrap gap-3"><div class="p-4 bg-white rounded-4 shadow"><i class="bi bi-gift-fill fs-2 text-primary"></i><h4>$25</h4><button class="btn btn-outline-primary mt-2" style="cursor:default;">Buy Now</button></div><div class="p-4 bg-white rounded-4 shadow"><i class="bi bi-gift-fill fs-2 text-primary"></i><h4>$50</h4><button class="btn btn-outline-primary mt-2" style="cursor:default;">Buy Now</button></div><div class="p-4 bg-white rounded-4 shadow"><i class="bi bi-gift-fill fs-2 text-primary"></i><h4>$100</h4><button class="btn btn-outline-primary mt-2" style="cursor:default;">Buy Now</button></div></div></div></section>
+
+<!-- Reservation Confirmation Mock -->
+<section class="py-3"><div class="container"><div class="reservation-confirm"><i class="bi bi-check-circle-fill fs-1"></i><h4>Reservation Confirmed!</h4><p>Table for 4 on Friday, June 28 at 7:00 PM</p><small>Confirmation #DB-2025-0628</small></div></div></section>
+
+<!-- Event Calendar -->
+<section id="events" class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4"> Upcoming Events</h2><div class="event-card"><div class="event-date-badge"><i class="bi bi-calendar"></i><br>JUN 28</div><div><h5 class="mb-1">🎷 Live Jazz Night</h5><p>7PM - 10PM | Free entry, special cocktails</p></div><span class="ms-auto badge bg-primary">RSVP Demo</span></div><div class="event-card"><div class="event-date-badge"><i class="bi bi-calendar"></i><br>JUL 04</div><div><h5 class="mb-1">🇺🇸 Independence Day BBQ</h5><p>All day | Live grill, fireworks</p></div><span class="ms-auto badge bg-primary">RSVP Demo</span></div></div></section>
+
+<!-- Instagram Feed -->
+<section class="py-5 bg-light"><div class="container"><h2 class="text-center fw-bold mb-4"> Follow Us @deliciousbites</h2><div class="insta-grid"><div class="insta-post" style="background-image:url('https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=150')"></div><div class="insta-post" style="background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=150')"></div><div class="insta-post" style="background-image:url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=150')"></div><div class="insta-post" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=150')"></div></div></div></section>
+
+<!-- Menu Section -->
+<section id="menu" class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4"> Signature Menu</h2><div class="row"><div class="col-md-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=100" class="menu-img" loading="lazy"><div class="menu-details"><h4>Afang Soup <span class="chef-badge">Chef's Choice</span><span class="spicy-badge">Medium</span></h4><p>Traditional Nigerian soup with assorted meats</p><div class="rating">★★★★★ (342)</div><span class="price">$8.99</span></div></div></div><div class="col-md-6"><div class="menu-item"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=100" class="menu-img" loading="lazy"><div class="menu-details"><h4>Classic Burger <span class="popular-badge">Bestseller</span></h4><p>Juicy beef patty with special sauce</p><div class="rating">★★★★★ (1.2k)</div><span class="price">$6.99</span></div></div></div></div></div></section>
+
+<!-- Order Section -->
+<section id="order" class="py-5 bg-light"><div class="container"><h2 class="text-center fw-bold mb-4"> Place Your Order</h2><div class="row g-3"><div class="col-md-6"><input class="form-control" placeholder="Full Name"></div><div class="col-md-6"><input class="form-control" placeholder="Phone"></div><div class="col-md-6"><select class="form-select"><option>Afang Soup - $8.99</option><option>Classic Burger - $6.99</option></select></div><div class="col-md-6"><input type="number" class="form-control" value="1"></div><div class="col-12"><textarea class="form-control" rows="2" placeholder="Delivery Address"></textarea></div><div class="col-12"><button class="btn btn-primary w-100 py-2" style="cursor:default;">Place Order (Demo)</button></div><p class="text-center mt-2"><i class="bi bi-truck"></i> Free delivery $15+ | Buy 2 Get 1 Free</p></div></div></section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4">Contact Us</h2><div class="row"><div class="col-md-6"><div class="contact-item"><i class="bi bi-geo-alt-fill"></i><div><strong>Address</strong><br>123 Foodie Street, Culinary City, ST 12345</div></div><div class="contact-item"><i class="bi bi-telephone-fill"></i><div><strong>Phone</strong><br><a href="tel:+15551234567" class="text-decoration-none">(555) 123-4567</a></div></div><div class="contact-item"><i class="bi bi-envelope-fill"></i><div><strong>Email</strong><br><a href="mailto:hello@deliciousbites.com" class="text-decoration-none">hello@deliciousbites.com</a></div></div></div><div class="col-md-6"><div class="bg-white p-4 rounded-4 shadow"><h5>Send Message</h5><input class="form-control mb-2" placeholder="Name"><input class="form-control mb-2" placeholder="Email"><textarea class="form-control mb-2" rows="3" placeholder="Message"></textarea><button class="btn btn-primary w-100" style="cursor:default;">Send</button></div></div></div></div></section>
+
+<!-- Google Maps -->
+<section class="py-5 bg-light"><div class="container"><h2 class="text-center fw-bold mb-4"> Find Us</h2><div class="ratio ratio-16x9 rounded-4 overflow-hidden"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2!2d-73.9878!3d40.7589!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1623456789012" width="100%" height="300" style="border:0;" allowfullscreen loading="lazy"></iframe></div><div class="text-center mt-3"><a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Directions →</a></div></div></section>
+
+<!-- FAQ -->
+<section class="py-5"><div class="container"><h2 class="text-center fw-bold mb-4"> FAQ</h2><div class="accordion" id="faqAcc"><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#f1">Do you offer delivery?</button></h2><div id="f1" class="accordion-collapse collapse show"><div class="accordion-body">Yes! Free delivery within 10 miles on orders $15+.</div></div></div><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2">Dietary restrictions?</button></h2><div id="f2" class="accordion-collapse collapse"><div class="accordion-body">Vegan, gluten-free, halal options available.</div></div></div></div></div></section>
+
+<!-- Privacy & Terms Links -->
+<section class="py-3 text-center"><div class="container"><a href="#" class="text-decoration-none me-3" style="cursor:default;">Privacy Policy</a><a href="#" class="text-decoration-none" style="cursor:default;">Terms of Service</a><a href="#" class="text-decoration-none ms-3" style="cursor:default;">Sitemap</a></div></section>
+
+<!-- Footer -->
+<footer class="footer-custom text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4"><h5>Delicious Bites</h5><p>Authentic global cuisine since 2012</p><span class="badge bg-warning text-dark">⭐ Michelin Guide 2024</span></div>
+            <div class="col-lg-4"><h5>Newsletter</h5><div class="d-flex"><input class="form-control me-2" placeholder="Email"><button class="btn btn-primary" style="cursor:default;">Subscribe</button></div></div>
+            <div class="col-lg-4"><h5>Follow Us</h5><a href="#" class="social-icon"><i class="bi bi-instagram"></i></a><a href="#" class="social-icon"><i class="bi bi-facebook"></i></a><a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a></div>
+        </div>
+        <div class="text-center pt-4 border-top border-secondary mt-3"><small>© 2025 Delicious Bites — All rights reserved. No JavaScript, pure HTML/CSS.</small></div>
+    </div>
+</footer>
+
+<!-- Bottom Navigation for Mobile -->
+<div class="bottom-nav">
+    <a href="#hero"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+    <a href="#menu"><i class="bi bi-list-ul"></i><span>Menu</span></a>
+    <a href="#order"><i class="bi bi-bag-check"></i><span>Order</span></a>
+    <a href="tel:+15551234567"><i class="bi bi-telephone-fill"></i><span>Call</span></a>
+    <a href="#contact"><i class="bi bi-geo-alt-fill"></i><span>Find Us</span></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
